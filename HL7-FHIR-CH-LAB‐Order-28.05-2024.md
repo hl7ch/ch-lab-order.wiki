@@ -19,9 +19,9 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
         * [FHIR IGs must not have a TODO to be eligible for FMM Level 3 (Emmanuel Eschmann, CISTEC) #280](https://github.com/hl7ch/ch-lab-order/issues/280): resolved
 
-        * [Examples needed that indicate request of analyses and linked information (Corina von Känel) #282](https://github.com/hl7ch/ch-lab-order/issues/282): not resolved (?)
+        * [Examples needed that indicate request of analyses and linked information (Corina von Känel) #282](https://github.com/hl7ch/ch-lab-order/issues/282): not resolved
         
-        * [Management Summary Change - rewording (Corina von Känel, CISTEC AG) #277](https://github.com/hl7ch/ch-lab-order/issues/277)
+        * [Management Summary Change - rewording (Corina von Känel, CISTEC AG) #277](https://github.com/hl7ch/ch-lab-order/issues/277): not resolved
 
 
 
