@@ -28,9 +28,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
     
 5. Timetable (HL7 Ballot)
-     * 10.05.2024 - IG delivery
-     * 14.05.2024 - TC meeting: Announcement of voting procedure, ballot, newsletter
-     * 17.05.2024 - Publication of FHIR IG's
+     
      * 05.08.2024 - End of registration for voting
      * 06.08.2024 - Start of ballot
      * 30.09.2024 - End of voting procedure
