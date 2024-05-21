@@ -11,22 +11,22 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * Austritte:
 4. Veranstaltungen
       
-3. Info Projektstand
+3. Info Projektstand, open and closed issues
 
-      * 
+    * negative-comment STU 2 Ballot
+        
+        * [Profiles: Laborverordnung ohne Verwendung von Questionnaire / QuestionnaireResponse fehlt (Emmanuel Eschmann, CISTEC AG) #81](https://github.com/hl7ch/ch-lab-order/issues/81): resolved
 
-      * 
-          * [ValueSet: Results Blood Group - IPS](https://hl7.org/fhir/uv/ips/STU1.1/ValueSet-results-blood-group-uv-ips.html)
-          * [Example reporting the BloodGroup, Rhd and Coombs-Test Result as HTML Table](https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/develop/Observation-BloodGroupFreeText.html)
-          
+        * [FHIR IGs must not have a TODO to be eligible for FMM Level 3 (Emmanuel Eschmann, CISTEC) #280](https://github.com/hl7ch/ch-lab-order/issues/280): resolved
+
+        * [Examples needed that indicate request of analyses and linked information (Corina von Känel) #282](https://github.com/hl7ch/ch-lab-order/issues/282): not resolved (?)
+        
+        * [Management Summary Change - rewording (Corina von Känel, CISTEC AG) #277](https://github.com/hl7ch/ch-lab-order/issues/277)
+
+
 
 4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
-    * [#68](https://github.com/hl7ch/ch-lab-report/issues/68) Do we need Observation Panel Profiles?
-    * [#69](https://github.com/hl7ch/ch-lab-report/issues/69) Observation grouper Categories
-    * [#70](https://github.com/hl7ch/ch-lab-report/issues/70) Limit image size to 20 megabytes
-    * [#71](https://github.com/hl7ch/ch-lab-report/issues/71) Example for renal Insufficiency
-    * [#73](https://github.com/hl7ch/ch-lab-report/issues/73) Results Blood Group, need Result document example.
-    * [#74](https://github.com/hl7ch/ch-lab-report/issues/74) Missing loinc codes for CH4 (and H2S) breath tests
+    
 5. Timetable (HL7 Ballot)
      * 10.05.2024 - IG delivery
      * 14.05.2024 - TC meeting: Announcement of voting procedure, ballot, newsletter
@@ -39,12 +39,15 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * 13.12.2024 - End of objection period
   [HL7 Balloting:](https://confluence.hl7.org/display/HL7/HL7+Balloting)
 5. Diskussion: Interesse an weiteren Projekten?
+
+<!--
     * FHIR Implementationsguide Labor Katalog
         * Die Labore halten ihre Kataloge im eigenen LIS vor, wahrscheinlich besteht vorderhand eine geringe Motivation für ein Austauschformat.
     * FHIR Implementationsguide Labor Auftrag (Weiterentwicklung)
         * Nach Ablauf der Objection Period wird eine Einladung für einen ersten VideoCall verschickt und das Interesse an einer Weiterentwicklung des IG diskutiert.
 6. Teilnehmer: Dejan Malesevic, Petra Wohler, Thomas Weilenmann, Andreas Buser, Patrick Walser, Corina von Känel, Elena Dumont, (Florian Schachlitz)
 7. Entschuldigt: Raphael Etter, Michael Feuz, Mathias Walker, Peter Keller, Elisa Miniussi, Reinhold Sojer, Simon Walter, Jürg Bleuer, Mario Fischer, Alexis Dumoulin
+-->
 
 *Google Meet:*
 
