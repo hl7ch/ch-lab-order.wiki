@@ -13,7 +13,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
       
 3. Info Projektstand, open and closed issues
 
-   [CI-Build develop](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html)
+    [CI-Build develop](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html)
 
     * negative-comment STU 2 Ballot
         
