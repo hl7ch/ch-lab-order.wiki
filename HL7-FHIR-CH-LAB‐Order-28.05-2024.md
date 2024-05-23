@@ -13,6 +13,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
       
 3. Info Projektstand, open and closed issues
 
+[CI-Build develop](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html)
+
     * negative-comment STU 2 Ballot
         
         * [Profiles: Laborverordnung ohne Verwendung von Questionnaire / QuestionnaireResponse fehlt (Emmanuel Eschmann, CISTEC AG) #81](https://github.com/hl7ch/ch-lab-order/issues/81): resolved
