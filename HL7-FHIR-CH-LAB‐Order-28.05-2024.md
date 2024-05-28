@@ -26,8 +26,10 @@ Note: Agenda items from participants are very welcome and can be communicated in
         * [Management Summary Change - rewording (Corina von Känel, CISTEC AG) #277](https://github.com/hl7ch/ch-lab-order/issues/277): not resolved
 
 5. Open issues 
-  * [Grafik 2.0.0 Ballot #322](Grafik 2.0.0 Ballot #322)
-  * [Patient Id, 2.00 Ballot #321](https://github.com/hl7ch/ch-lab-order/issues/321) 
+  
+     * [Patient Id, 2.00 Ballot #321](https://github.com/hl7ch/ch-lab-order/issues/321)
+     * [Grafik 2.0.0 Ballot #322](Grafik 2.0.0 Ballot #322)
+
 6. Timetable (HL7 Ballot)
      
      * 05.08.2024 - End of registration for voting
