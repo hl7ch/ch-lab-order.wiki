@@ -9,9 +9,9 @@ Note: Agenda items from participants are very welcome and can be communicated in
 2. Laborprojektgruppe
      * neue Mitglieder:
      * Austritte:
-4. Veranstaltungen
+3. Veranstaltungen
       
-3. Info Projektstand, open and closed issues
+4. Info Projektstand, open and closed issues
 
     [CI-Build develop](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html)
 
@@ -27,9 +27,9 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
 
 
-4. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
+5. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
     
-5. Timetable (HL7 Ballot)
+6. Timetable (HL7 Ballot)
      
      * 05.08.2024 - End of registration for voting
      * 06.08.2024 - Start of ballot
@@ -38,7 +38,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * 29.11.2024 - Publication of result of voting procedure, start of objection period
      * 13.12.2024 - End of objection period
   [HL7 Balloting:](https://confluence.hl7.org/display/HL7/HL7+Balloting)
-5. Varia: [Profile: ChLabObservationBloodGroup](https://github.com/hl7ch/ch-lab-report/issues/92)
+7. Varia: [Profile: ChLabObservationBloodGroup](https://github.com/hl7ch/ch-lab-report/issues/92)
 
 <!--
     * FHIR Implementationsguide Labor Katalog
@@ -46,8 +46,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * FHIR Implementationsguide Labor Auftrag (Weiterentwicklung)
         * Nach Ablauf der Objection Period wird eine Einladung für einen ersten VideoCall verschickt und das Interesse an einer Weiterentwicklung des IG diskutiert.
 -->
-6. Teilnehmer:  Corina von Känel, Michael Feuz, (Florian Schachlitz)
-7. Entschuldigt: Elena Dumont, Dejan Malesevic, Petra Wohler, Thomas Weilenmann, Andreas Buser, Jürg Bleuer, Peter Keller, Simon Walter, Patrick Jolo
+8. Teilnehmer:  Corina von Känel, Michael Feuz, (Florian Schachlitz)
+9. Entschuldigt: Elena Dumont, Dejan Malesevic, Petra Wohler, Thomas Weilenmann, Andreas Buser, Jürg Bleuer, Peter Keller, Simon Walter, Patrick Jolo
 
 
 *Google Meet:*
