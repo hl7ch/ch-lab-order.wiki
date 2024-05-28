@@ -28,7 +28,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 5. Open issues 
   
      * [Patient Id, 2.00 Ballot #321](https://github.com/hl7ch/ch-lab-order/issues/321)
-     * [Grafik 2.0.0 Ballot #322](Grafik 2.0.0 Ballot #322)
+     * [Grafik 2.0.0 Ballot #322](https://github.com/hl7ch/ch-lab-order/issues/322)
 
 6. Timetable (HL7 Ballot)
      
