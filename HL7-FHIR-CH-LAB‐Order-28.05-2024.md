@@ -27,7 +27,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
 
 
-5. [Open issues](https://github.com/hl7ch/ch-lab-report/issues]
+5. [Open issues](https://github.com/hl7ch/ch-lab-report/issues/92]
     
 6. Timetable (HL7 Ballot)
      
