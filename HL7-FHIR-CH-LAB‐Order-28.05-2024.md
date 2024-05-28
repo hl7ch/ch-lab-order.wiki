@@ -27,8 +27,9 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
 
 
-5. [Open issues](https://github.com/hl7ch/ch-lab-report/issues/92]
-    
+5. Open issues 
+  * [Grafik 2.0.0 Ballot #322](Grafik 2.0.0 Ballot #322]
+  * [Patient Id, 2.00 Ballot #321](https://github.com/hl7ch/ch-lab-order/issues/321) 
 6. Timetable (HL7 Ballot)
      
      * 05.08.2024 - End of registration for voting
