@@ -45,11 +45,12 @@ Note: Agenda items from participants are very welcome and can be communicated in
         * Die Labore halten ihre Kataloge im eigenen LIS vor, wahrscheinlich besteht vorderhand eine geringe Motivation für ein Austauschformat.
     * FHIR Implementationsguide Labor Auftrag (Weiterentwicklung)
         * Nach Ablauf der Objection Period wird eine Einladung für einen ersten VideoCall verschickt und das Interesse an einer Weiterentwicklung des IG diskutiert.
+-->
 6. Teilnehmer:  Corina von Känel, Michael Feuz, Elena Dumont, (Florian Schachlitz)
 7. Entschuldigt: Dejan Malesevic, Petra Wohler, Thomas Weilenmann, Andreas Buser, Jürg Bleuer, Peter Keller, Simon Walter, Patrick Jolo
 
 Raphael Etter, Michael Feuz, Mathias Walker, Peter Keller, Elisa Miniussi, Reinhold Sojer, Simon Walter, Jürg Bleuer
--->
+
 
 *Google Meet:*
 
