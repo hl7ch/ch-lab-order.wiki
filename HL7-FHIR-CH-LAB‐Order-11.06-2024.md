@@ -2,7 +2,7 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Note: Agenda items from participants are very welcome and can be communicated in advance to Marcel Hanselmann, project manager 'Laborprojektgruppe'.
 
-### VideoConference Tue 28.05 2024, 2:15 PM - 3:15 PM
+### VideoConference Tue 11.06 2024, 2:15 PM - 3:15 PM
 
 #### Agenda
 1. Begrüssung
