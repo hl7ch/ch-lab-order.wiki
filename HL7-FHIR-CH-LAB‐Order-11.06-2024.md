@@ -19,14 +19,14 @@ Note: Agenda items from participants are very welcome and can be communicated in
         
         * [Examples needed that indicate request of analyses and linked information (Corina von Känel) #282](https://github.com/hl7ch/ch-lab-order/issues/282): not resolved
 
-            a. [Example Anticoagulation control](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/Bundle-0-best-practice-document-with-sr.html#hcServiceRequest_0-best-practice-service-request-1)
+            a. delivered Example [Anticoagulation control](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/Bundle-0-best-practice-document-with-sr.html#hcServiceRequest_0-best-practice-service-request-1)
 
-            b. [Example Vitamin D Limitation: Renal Insufficiendy](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/Bundle-1-tvt-document-with-sr.html#hcServiceRequest_1-tvt-service-request-5)
+            b. delivered Example [Vitamin D Limitation: Renal Insufficiency](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/Bundle-1-tvt-document-with-sr.html#hcServiceRequest_1-tvt-service-request-5)
 
         
         * [Management Summary Change - rewording (Corina von Känel, CISTEC AG) #277](https://github.com/hl7ch/ch-lab-order/issues/277): not resolved
 
-            a. Renamed Management Summary with Requirements: [Implementation guide Home](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html#requirements)
+            a. Renamed Management Summary with Requirements and replaced 'order system' with 'order' : [Implementation guide Home](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html#requirements)
 
 5. Open issues 
   
