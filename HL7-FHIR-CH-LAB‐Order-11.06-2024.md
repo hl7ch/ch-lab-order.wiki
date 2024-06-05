@@ -18,10 +18,16 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * negative-comment STU 2 Ballot
         
         * [Examples needed that indicate request of analyses and linked information (Corina von Känel) #282](https://github.com/hl7ch/ch-lab-order/issues/282): not resolved
+
+            * [Example Anticoagulation control](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/Bundle-0-best-practice-document-with-sr.html#
+[0-best-practice-ServiceRequest-1.pdf](https://github.com/user-attachments/files/15580349/0-best-practice-ServiceRequest-1.pdf)
+hcServiceRequest_0-best-practice-service-request-1). Since the rendering by FHIR Publisher is not complete, there is here the source code: 
         
         * [Management Summary Change - rewording (Corina von Känel, CISTEC AG) #277](https://github.com/hl7ch/ch-lab-order/issues/277): not resolved
 
 5. Open issues 
+[0-best-practice-ServiceRequest-1.pdf](https://github.com/user-attachments/files/15580317/0-best-practice-ServiceRequest-1.pdf)
+
   
      * [Patient Id, 2.00 Ballot #321](https://github.com/hl7ch/ch-lab-order/issues/321)
      * [Grafik 2.0.0 Ballot #322](https://github.com/hl7ch/ch-lab-order/issues/322)
