@@ -19,6 +19,25 @@ Note: Agenda items from participants are very welcome and can be communicated in
         
         * [Examples needed that indicate request of analyses and linked information (Corina von Känel) #282](https://github.com/hl7ch/ch-lab-order/issues/282): not resolved
 
+a. delivered Example [Anticoagulation control](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/Bundle-0-best-practice-document-with-sr.html#hcServiceRequest_0-best-practice-service-request-1); not rendered in FHIR Publisher:
+
+                * reasonCode.coding.code = #250361003
+                * reasonCode.coding.system = $sct
+                * reasonCode.coding.display = "Heparin control test (procedure)"
+                * reasonCode.text = "Patient gets Heparin injections"
+                * reasonReference = Reference(ConditionAnticoagulation)
+
+
+
+            b. delivered Example [Vitamin D Limitation: Renal Insufficiency](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/Bundle-1-tvt-document-with-sr.html#hcServiceRequest_1-tvt-service-request-5); not rendered in FHIR Publisher:
+
+                * reasonCode.coding.code = #723190009
+                * reasonCode.coding.system = $sct
+                * reasonCode.coding.display = "Chronic renal insufficiency (disorder)"
+                * reasonCode.text = "Limitation of Vit. D Lab Analyse"
+                * reasonReference = Reference(ConditionRenalInsufficiency)
+
+
             
         
         * [Management Summary Change - rewording (Corina von Känel, CISTEC AG) #277](https://github.com/hl7ch/ch-lab-order/issues/277): not resolved
