@@ -26,7 +26,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
         
         * [Management Summary Change - rewording (Corina von Känel, CISTEC AG) #277](https://github.com/hl7ch/ch-lab-order/issues/277): not resolved
 
-            a. [Implementation guide Home](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html#requirements)
+            a. Renamed Management Summary with Requirements: [Implementation guide Home](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html#requirements)
 
 5. Open issues 
   
