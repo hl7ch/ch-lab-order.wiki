@@ -2,7 +2,7 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Note: Agenda items from participants are very welcome and can be communicated in advance to Marcel Hanselmann, project manager 'Laborprojektgruppe'.
 
-### VideoConference Tue 11.06 2024, 2:15 PM - 3:15 PM
+### VideoConference Tue 11.06 2024, 1:30 PM - 3:15 PM
 
 #### Agenda
 1. Begrüssung
@@ -11,7 +11,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * Austritte:
 3. Veranstaltungen
       
-4. Info Projektstand, open and closed issues
+4. Projektstand: Aus Termingründen kann Corina nur vorgängig von 13:30 bis 14:15 Uhr teilnehmen.
 
     [CI-Build develop](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html)
 
@@ -43,6 +43,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
   
      * [Patient Id, 2.00 Ballot #321](https://github.com/hl7ch/ch-lab-order/issues/321)
      * [Grafik 2.0.0 Ballot #322](https://github.com/hl7ch/ch-lab-order/issues/322)
+5. Besprechung [CH LAB-Result](https://github.com/hl7ch/ch-lab-report/wiki/HL7-FHIR-CH-LAB%E2%80%90Result-11.06-2024)
 
 6. Timetable (HL7 Ballot)
      
@@ -53,7 +54,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * 29.11.2024 - Publication of result of voting procedure, start of objection period
      * 13.12.2024 - End of objection period
   [HL7 Balloting:](https://confluence.hl7.org/display/HL7/HL7+Balloting)
-7. Varia: [Profile: ChLabObservationBloodGroup](https://github.com/hl7ch/ch-lab-report/issues/92)
+
 
 <!--
     * FHIR Implementationsguide Labor Katalog
@@ -61,7 +62,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * FHIR Implementationsguide Labor Auftrag (Weiterentwicklung)
         * Nach Ablauf der Objection Period wird eine Einladung für einen ersten VideoCall verschickt und das Interesse an einer Weiterentwicklung des IG diskutiert.
 -->
-8. Teilnehmer:  Corina von Känel, Michael Feuz, 
+8. Teilnehmer:  Corina von Känel, Marcel Hanselmann, 
 9. Entschuldigt: Elena Dumont, Dejan Malesevic, Petra Wohler, Thomas Weilenmann, Andreas Buser, Jürg Bleuer, Peter Keller, Simon Walter, Patrick Jolo, Florian Schachlitz, Mathias Walker
 
 
