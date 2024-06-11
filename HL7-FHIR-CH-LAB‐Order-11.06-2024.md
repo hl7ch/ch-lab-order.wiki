@@ -17,7 +17,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
     * negative-comment STU 2 Ballot
         
-        * [Examples needed that indicate request of analyses and linked information (Corina von Känel) #282](https://github.com/hl7ch/ch-lab-order/issues/282): not resolved
+        * [Examples needed that indicate request of analyses and linked information (Corina von Känel) #282](https://github.com/hl7ch/ch-lab-order/issues/282): resolved
 
             a. delivered Example [Anticoagulation control](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/Bundle-0-best-practice-document-with-sr.html#hcServiceRequest_0-best-practice-service-request-1); not rendered in FHIR Publisher:
 
@@ -35,7 +35,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
                 * reasonCode.text = "Limitation of Vit. D Lab Analyse"
                 * reasonReference = Reference(ConditionRenalInsufficiency)            
         
-        * [Management Summary Change - rewording (Corina von Känel, CISTEC AG) #277](https://github.com/hl7ch/ch-lab-order/issues/277): not resolved
+        * [Management Summary Change - rewording (Corina von Känel, CISTEC AG) #277](https://github.com/hl7ch/ch-lab-order/issues/277): resolved
 
             a. Renamed 'Management Summary' with 'Requirements' and replaced 'order system' with 'order' : [Implementation guide Home](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html#requirements)
 
