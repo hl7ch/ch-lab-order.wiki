@@ -62,8 +62,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * FHIR Implementationsguide Labor Auftrag (Weiterentwicklung)
         * Nach Ablauf der Objection Period wird eine Einladung für einen ersten VideoCall verschickt und das Interesse an einer Weiterentwicklung des IG diskutiert.
 -->
-8. Teilnehmer:  Corina von Känel, Marcel Hanselmann, 
-9. Entschuldigt: Elena Dumont, Dejan Malesevic, Petra Wohler, Thomas Weilenmann, Andreas Buser, Jürg Bleuer, Peter Keller, Simon Walter, Patrick Jolo, Florian Schachlitz, Mathias Walker
+8. Teilnehmer:  Corina von Känel, Marcel Hanselmann,  Florian Schachlitz, Mathias Maitrejean (?), Elena Dumont, Peter Keller (?), Reinhold Sojer (?), Simon Walter (?),
+9. Entschuldigt: Petra Wohler, Thomas Weilenmann, Andreas Buser, Patrick Jolo, Mathias Walker, Verena Pflieger, Christof Schneider
 
 
 *Google Meet:*
