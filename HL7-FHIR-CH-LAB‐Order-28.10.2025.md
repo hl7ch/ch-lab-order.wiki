@@ -7,11 +7,11 @@ Note: Agenda items from participants are very welcome and can be communicated in
 #### Agenda
 1. Begrüssung
 2. Laborprojektgruppe
-     * neue Mitglieder:
+     * neue Mitglieder: Mario Rauer
      * Austritte:
 3. Veranstaltungen
       
-4. Projektstand CH LAB-Order(R4): 
+4. Projektstand CH LAB-Order(R4): [TC Meeting am 18. November 2025](https://0xlum.mjt.lu/nl3/0DBX-ehd5VEp_5Ln5Ni0Tg?m=AUgAAHzf75YAAAAUsDQAAJrxw74AAAAAuUwAAQrmABk0uABo3k8VE74AGyieTtGnlzQy0K6cDwAVQvk&b=a8c24d1e&e=ed48b8c6&x=CbL8Y4wjmDcuUw_-9oNlueLdYs5jEu-wjPMySfjAya4)
 
     [CI-Build develop](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html)
 
@@ -50,7 +50,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
         * Informative Ballot: CH EPR FHIR, CH EPL
 
 8. Teilnehmer:  Mario Rauer (für Verena Pflieger - Dorner), Thomas Weilenmann, Patrick Walser(?), Michael Feuz, Simon Walter (?), Maitrejean Mathias(?), Marcel Hanselmann, 
-9. Entschuldigt: Florian Schachlitz, Petra Wohler, Mathias Walker, Michael Etter, Corina von Känel
+9. Entschuldigt: Florian Schachlitz, Petra Wohler, Mathias Walker, Raphael Etter, Corina von Känel
 
 10. Informationen zum Video Call:
 Einladung Video Call zu CH LAB-Order, CH LAB-Result
