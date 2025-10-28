@@ -15,11 +15,11 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
     [CI-Build develop](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html)
 
-    [CI-Build develop](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/issue-385/index.html)
+    [CI-Build issue-385](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/issue-385/index.html)
 
-    * negative-comment STU 2 Ballot
+    * negative-comment STU 3 Ballot
         
-        * [Examples needed that indicate request of analyses and linked information (Corina von Känel) #282](https://github.com/hl7ch/ch-lab-order/issues/282): >>> resolved
+        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
 
             a. delivered Example [Anticoagulation control](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/Bundle-0-best-practice-document-with-sr.html#hcServiceRequest_0-best-practice-service-request-1); not rendered in FHIR Publisher:
 
