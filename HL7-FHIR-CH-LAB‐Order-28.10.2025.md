@@ -50,7 +50,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
         * STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
         * Informative Ballot: CH EPR FHIR, CH EPL
 
-8. Teilnehmer:  Mario Rauer (für Verena Pflieger - Dorner), Thomas Weilenmann, Patrick Walser(?), Michael Feuz, Simon Walter (?), Maitrejean Mathias(?), Marcel Hanselmann, René Grob
+8. Teilnehmer:  Mario Rauer (für Verena Pflieger - Dorner), Thomas Weilenmann, Patrick Walser(?), Michael Feuz, Simon Walter (?), Maitrejean Mathias(?), Marcel Hanselmann, René Grob, Patrick Jolo
 9. Entschuldigt: Florian Schachlitz, Petra Wohler, Mathias Walker, Raphael Etter, Corina von Känel, Mario Fischer
 
 10. Informationen zum Video Call:
