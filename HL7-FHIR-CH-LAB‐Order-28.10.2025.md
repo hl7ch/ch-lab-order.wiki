@@ -30,17 +30,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
         * [Case Studies in English - Case Study 4 - Describe Creation and Resulting of Reflex Orders (Will Schaefermeier, Epic) #383](https://github.com/hl7ch/ch-lab-order/issues/383):
         * [Artifacts Summary - Clarify references to other structure in Example (Will Schaefermeier, Epic) #384](https://github.com/hl7ch/ch-lab-order/issues/384):
         * [Artifacts Summary - Remove or Re-state examples that reference unpublished Order Catalog IG (Will Schaefermeier, Epic) #385](https://github.com/hl7ch/ch-lab-order/issues/385):
-        
-
-            
-
-
-
-
-        
-        * [Management Summary Change - rewording (Corina von Känel, CISTEC AG) #277](https://github.com/hl7ch/ch-lab-order/issues/277): >>> resolved
-
-            a. Renamed 'Management Summary' with 'Requirements' and replaced 'order system' with 'order' : [Implementation guide Home](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html#requirements)
+                   
 
 5. Open issues 
   
@@ -48,14 +38,18 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * [Grafik 2.0.0 Ballot #322](https://github.com/hl7ch/ch-lab-order/issues/322)
 5. Besprechung [CH LAB-Result](https://github.com/hl7ch/ch-lab-report/wiki/HL7-FHIR-CH-LAB%E2%80%90Result-11.06-2024)
 
-6. Timetable (HL7 Ballot)
-     
-     * 05.08.2024 - End of registration for voting
-     * 06.08.2024 - Start of ballot
-     * 30.09.2024 - End of voting procedure
-     * 18.10.2024 - Publication of interim result of voting procedure to participants
-     * 29.11.2024 - Publication of result of voting procedure, start of objection period
-     * 13.12.2024 - End of objection period
+6. Timetable (HL7 Ballot 2025)
+    * Voting procedure
+      * Mon, 20.10.2025 Publication of interim result of voting procedure to participants
+    * Objection period
+      * Mon, 01.12.2025 Publication of result of voting procedure, start of objection period
+Mon, 15.12.2025 End of objection period
+Final publication
+End of year Publication
+IGs in ballot:
+STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
+Informative Ballot: CH EPR FHIR, CH EPL
+
   [HL7 Balloting:](https://confluence.hl7.org/display/HL7/HL7+Balloting)
 
 
