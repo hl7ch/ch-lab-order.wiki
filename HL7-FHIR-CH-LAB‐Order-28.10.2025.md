@@ -20,15 +20,17 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * negative-comment STU 3 Ballot
         
         * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
-        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
-        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
-        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
-        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
-        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
-        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
-        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
-        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
-        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
+        * [Home - Use ServiceRequest and Task as the fundamental set of resources to satisfy the core requirements in Section 1.3 (Will Schaefermeier, Epic) #372](https://github.com/hl7ch/ch-lab-order/issues/372):
+        * [Use Cases in English - Use Case 1 - What is the exchange mechanism for lab orders? (Will Schaefermeier, Epic) #377](https://github.com/hl7ch/ch-lab-order/issues/377):
+        * [Use Cases in English - Use Case 4 - Unclear how the order Document can be modified (Will Schaefermeier, Epic) #378](https://github.com/hl7ch/ch-lab-order/issues/378):
+        * [Use Cases in English - Add Examples of Exception or Error Workflows (Will Schaefermeier, Epic) #379](https://github.com/hl7ch/ch-lab-order/issues/379):
+        * [Use Cases in English - Use Case 5 - Include references to all specifications in the use case (Will Schaefermeier, Epic) #380](https://github.com/hl7ch/ch-lab-order/issues/380):
+        * [Use Cases in English - Use Case 5 - Recommend having client-based test compendiums (Will Schaefermeier, Epic) #381](https://github.com/hl7ch/ch-lab-order/issues/381):
+        * [SepsisWorkup - JSON Representation - Removed contained Provenance resource (Will Schaefermeier, Epic) #382](https://github.com/hl7ch/ch-lab-order/issues/382):
+        * [Case Studies in English - Case Study 4 - Describe Creation and Resulting of Reflex Orders (Will Schaefermeier, Epic) #383](https://github.com/hl7ch/ch-lab-order/issues/383):
+        * [Artifacts Summary - Clarify references to other structure in Example (Will Schaefermeier, Epic) #384](https://github.com/hl7ch/ch-lab-order/issues/384):
+        * [Artifacts Summary - Remove or Re-state examples that reference unpublished Order Catalog IG (Will Schaefermeier, Epic) #385](https://github.com/hl7ch/ch-lab-order/issues/385):
+        
 
             
 
