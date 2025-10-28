@@ -38,33 +38,26 @@ Note: Agenda items from participants are very welcome and can be communicated in
 
 6. Timetable (HL7 Ballot 2025)
     * Voting procedure
-      * Mon, 20.10.2025 Publication of interim result of voting procedure to participants
+        * Mon, 20.10.2025 Publication of interim result of voting procedure to participants
     * Objection period
-      * Mon, 01.12.2025 Publication of result of voting procedure, start of objection period
-Mon, 15.12.2025 End of objection period
-Final publication
-End of year Publication
-IGs in ballot:
-STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
-Informative Ballot: CH EPR FHIR, CH EPL
+        * Mon, 01.12.2025 Publication of result of voting procedure, start of objection period
+        * Mon, 15.12.2025 End of objection period
+    * Final publication
+        * End of year Publication
+    * IGs in ballot:
+        * STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
+        * Informative Ballot: CH EPR FHIR, CH EPL
 
   [HL7 Balloting:](https://confluence.hl7.org/display/HL7/HL7+Balloting)
 
-
-<!--
-    * FHIR Implementationsguide Labor Katalog
-        * Die Labore halten ihre Kataloge im eigenen LIS vor, wahrscheinlich besteht vorderhand eine geringe Motivation für ein Austauschformat.
-    * FHIR Implementationsguide Labor Auftrag (Weiterentwicklung)
-        * Nach Ablauf der Objection Period wird eine Einladung für einen ersten VideoCall verschickt und das Interesse an einer Weiterentwicklung des IG diskutiert.
--->
-8. Teilnehmer:  Corina von Känel, Marcel Hanselmann,  Florian Schachlitz, Mathias Maitrejean (?), Elena Dumont, Peter Keller (?), Reinhold Sojer (?), Simon Walter (?),
-9. Entschuldigt: Petra Wohler, Thomas Weilenmann, Andreas Buser, Patrick Jolo, Mathias Walker, Verena Pflieger, Christof Schneider
+8. Teilnehmer:  Mario Rauer (für Verena Pflieger - Dorner), Thomas Weilenmann, Patrick Walser, Florian Schachlitz, Mathias Maitrejean (?), Elena Dumont, Peter Keller (?), Reinhold Sojer (?), Simon Walter (?), Marcel Hanselmann, 
+9. Entschuldigt: Petra Wohler,  Andreas Buser, Patrick Jolo, Mathias Walker, Verena Pflieger, Christof Schneider
 
 
-*Google Meet:*
-
-*[Join the video meeting](https://meet.google.com/zkw-qdbc-yov)*
-
-*Otherwise, to join by phone, dial +41 43 430 94 04 and enter this PIN: 872 385 939‬# [view more phone numbers](https://tel.meet/zkw-qdbc-yov?pin=6272626449881&hs=1)*
-
-Use the current version of one of these browsers: Google Chrome, Mozilla Firefox, Microsoft Edge, Apple Safari
+Einladung Video Call zu CH LAB-Order, CH LAB-Result
+Dienstag, 28. Oktober · 13:30 bis 14:30
+Zeitzone: Europe/Zurich
+Google Meet-Teilnahmeinformationen
+Link für Videoanruf: https://meet.google.com/cwo-asdq-nbe
+Oder telefonisch: ‪(CH) +41 43 430 94 48‬ PIN: ‪850 406 433‬#
+Weitere Telefonnummern: https://tel.meet/cwo-asdq-nbe?pin=5782284039968
