@@ -48,12 +48,10 @@ Note: Agenda items from participants are very welcome and can be communicated in
         * STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
         * Informative Ballot: CH EPR FHIR, CH EPL
 
-  [HL7 Balloting:](https://confluence.hl7.org/display/HL7/HL7+Balloting)
+8. Teilnehmer:  Mario Rauer (für Verena Pflieger - Dorner), Thomas Weilenmann, Patrick Walser(?), Michael Feuz, Simon Walter (?), Maitrejean Mathias(?), Marcel Hanselmann, 
+9. Entschuldigt: Florian Schachlitz, Petra Wohler, Mathias Walker, Michael Etter, Corina von Känel
 
-8. Teilnehmer:  Mario Rauer (für Verena Pflieger - Dorner), Thomas Weilenmann, Patrick Walser, Florian Schachlitz, Mathias Maitrejean (?), Elena Dumont, Peter Keller (?), Reinhold Sojer (?), Simon Walter (?), Marcel Hanselmann, 
-9. Entschuldigt: Petra Wohler,  Andreas Buser, Patrick Jolo, Mathias Walker, Verena Pflieger, Christof Schneider
-
-
+10. Informationen zum Video Call:
 Einladung Video Call zu CH LAB-Order, CH LAB-Result
 Dienstag, 28. Oktober · 13:30 bis 14:30
 Zeitzone: Europe/Zurich
