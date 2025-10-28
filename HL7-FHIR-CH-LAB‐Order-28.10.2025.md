@@ -14,9 +14,9 @@ Note: Agenda items from participants are very welcome and can be communicated in
       
 4. Projektstand CH LAB-Order(R4): 
 
-    [CI-Build develop](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html)
+   * [CI-Build develop](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html)
 
-    [CI-Build issue-385](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/issue-385/index.html): Refactor examples that reference unpublished Order Catalog IG
+   * [CI-Build issue-385](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/issue-385/index.html): Refactor examples that reference unpublished Order Catalog IG
 
     * negative-comment STU 3 Ballot
         
