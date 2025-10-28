@@ -20,22 +20,21 @@ Note: Agenda items from participants are very welcome and can be communicated in
     * negative-comment STU 3 Ballot
         
         * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
+        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
+        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
+        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
+        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
+        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
+        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
+        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
+        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
+        * [Home (Will Schaefermeier, Epic) #371](https://github.com/hl7ch/ch-lab-order/issues/371):
 
-            a. delivered Example [Anticoagulation control](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/Bundle-0-best-practice-document-with-sr.html#hcServiceRequest_0-best-practice-service-request-1); not rendered in FHIR Publisher:
+            
 
-                * reasonCode.coding.code = #250361003
-                * reasonCode.coding.system = $sct
-                * reasonCode.coding.display = "Heparin control test (procedure)"
-                * reasonCode.text = "Patient gets Heparin injections"
-                * reasonReference = Reference(ConditionAnticoagulation)
 
-            b. delivered Example [Vitamin D Limitation: Renal Insufficiency](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/Bundle-1-tvt-document-with-sr.html#hcServiceRequest_1-tvt-service-request-5); not rendered in FHIR Publisher:
 
-                * reasonCode.coding.code = #723190009
-                * reasonCode.coding.system = $sct
-                * reasonCode.coding.display = "Chronic renal insufficiency (disorder)"
-                * reasonCode.text = "Limitation of Vit. D Lab Analyse"
-                * reasonReference = Reference(ConditionRenalInsufficiency)            
+
         
         * [Management Summary Change - rewording (Corina von Känel, CISTEC AG) #277](https://github.com/hl7ch/ch-lab-order/issues/277): >>> resolved
 
