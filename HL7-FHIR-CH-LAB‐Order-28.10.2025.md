@@ -11,7 +11,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
      * Austritte:
 3. Veranstaltungen
       
-4. Projektstand: 
+4. Projektstand CH LAB-Order(R4): 
 
     [CI-Build develop](https://build.fhir.org/ig/hl7ch/ch-lab-order/branches/develop/index.html)
 
@@ -34,7 +34,8 @@ Note: Agenda items from participants are very welcome and can be communicated in
 5. Open issues 
      * [Patient Id, 2.00 Ballot #321](https://github.com/hl7ch/ch-lab-order/issues/321)
      * [Grafik 2.0.0 Ballot #322](https://github.com/hl7ch/ch-lab-order/issues/322)
-5. Besprechung [CH LAB-Result](https://github.com/hl7ch/ch-lab-report/wiki/HL7-FHIR-CH-LAB%E2%80%90Result-11.06-2024)
+
+5. Projektstand CH LAB-Report (R4)[CH LAB-Result](https://github.com/hl7ch/ch-lab-report/issues)
 
 6. Timetable (HL7 Ballot 2025)
     * Voting procedure
