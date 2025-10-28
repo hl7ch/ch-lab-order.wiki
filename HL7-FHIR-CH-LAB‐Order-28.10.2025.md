@@ -31,9 +31,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
         * [Artifacts Summary - Clarify references to other structure in Example (Will Schaefermeier, Epic) #384](https://github.com/hl7ch/ch-lab-order/issues/384):
         * [Artifacts Summary - Remove or Re-state examples that reference unpublished Order Catalog IG (Will Schaefermeier, Epic) #385](https://github.com/hl7ch/ch-lab-order/issues/385):
                    
-
 5. Open issues 
-  
      * [Patient Id, 2.00 Ballot #321](https://github.com/hl7ch/ch-lab-order/issues/321)
      * [Grafik 2.0.0 Ballot #322](https://github.com/hl7ch/ch-lab-order/issues/322)
 5. Besprechung [CH LAB-Result](https://github.com/hl7ch/ch-lab-report/wiki/HL7-FHIR-CH-LAB%E2%80%90Result-11.06-2024)
