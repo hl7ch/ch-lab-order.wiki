@@ -51,7 +51,7 @@ Note: Agenda items from participants are very welcome and can be communicated in
         * Informative Ballot: CH EPR FHIR, CH EPL
 
 8. Teilnehmer:  Mario Rauer (für Verena Pflieger - Dorner), Thomas Weilenmann, Patrick Walser(?), Michael Feuz, Simon Walter (?), Maitrejean Mathias(?), Marcel Hanselmann, 
-9. Entschuldigt: Florian Schachlitz, Petra Wohler, Mathias Walker, Raphael Etter, Corina von Känel
+9. Entschuldigt: Florian Schachlitz, Petra Wohler, Mathias Walker, Raphael Etter, Corina von Känel, Mario Fischer
 
 10. Informationen zum Video Call:
 Einladung Video Call zu CH LAB-Order, CH LAB-Result
